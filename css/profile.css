@@ -1,0 +1,19 @@
+.bg {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 200px; /* You can adjust this value as needed */
+  }
+  
+  .profile-container {
+    margin-right: 10px; /* Adjust this margin to reduce the gap */
+    
+  }
+  
+  .profile-img img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+  

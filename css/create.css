@@ -1,0 +1,348 @@
+/* General Reset and Font Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* Body & Layout */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #333;
+}
+
+/* Journal Section */
+.journal {
+  background: url(../img/bg.png) no-repeat;
+  background-size: contain;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.journalForm {
+  width: 80%;
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.journal-label {
+  display: block;
+  font-size: 1.2rem;
+  font-weight: 700;
+  font-family: "Space Mono", monospace;
+  color: #2b56ce;
+  margin-bottom: 10px;
+}
+
+/* Input, Textarea, Select */
+input[type="text"], input[type="date"], input[type="url"], input[type="file"], select, .input-field, .date {
+  width: 100%;
+  max-width: 1000px;
+  padding: 12px;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  font-family: "Space Mono", monospace;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+input[type="text"]:focus, input[type="date"]:focus, input[type="url"]:focus, select:focus, .input-field:focus, .date:focus {
+  outline-color: #2b56ce;
+  color: #2b56ce;
+}
+
+textarea {
+  width: 100%;
+  max-width: 1000px;
+  height: 200px;
+  padding: 12px;
+  font-size: 1rem;
+  font-family: "Space Mono", monospace;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  background-color: #263238;
+  color: #fff;
+  resize: vertical;
+}
+
+/* Slider */
+.slider {
+  width: 100%;
+  max-width: 1000px;
+  margin: 1em auto;
+  padding: 0;
+}
+
+.slider-value {
+  text-align: center;
+  font-family: "Space Mono", monospace;
+  font-size: 1.2rem;
+  color: rgb(7, 35, 87);
+  margin-top: -10px;
+}
+
+input[type="range"] {
+  width: 100%;
+  max-width: 1000px;
+  height: 2px;
+  background-color: #d9e9fe;
+  border: none;
+  outline: none;
+  -webkit-appearance: none;
+}
+
+input[type="range"]:focus {
+  outline: none;
+}
+
+/* Buttons */
+.save {
+  color: #fff;
+  font-size: 16px;
+  background-color: rgb(7, 35, 87); /* Change background color */
+  display: block;
+  padding: 12px 20px;
+  transition: all 0.1s;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.save:hover {
+  background-color: #d9e9fe;
+  color: #2b56ce;
+  font-weight: 700;
+  transform: scale(1.08);
+}
+
+button:focus {
+  outline: none;
+}
+
+/* Mood and Weather Checkboxes */
+.checkbox-group input {
+  margin-right: 10px;
+}
+
+.checkbox-group label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.checkbox-group {
+  margin-bottom: 20px;
+}
+
+.checkbox-group input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+/* Gratitude & Tasks */
+#gratitude-container input {
+  width: 100%;
+  max-width: 1000px;
+  padding: 12px;
+  margin-bottom: 10px;
+  font-size: 1rem;
+  font-family: "Space Mono", monospace;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+#gratitude-container input[type="text"]:focus {
+  outline-color: #2b56ce;
+  color: #2b56ce;
+}
+
+.description > textarea {
+  width: 100%;
+  max-width: 1000px;
+  height: 120px;
+  margin: 1em auto;
+  padding: 1em;
+  border-radius: 5px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  background-color: #f5f7fa;
+  font-family: "Space Mono", monospace;
+  font-size: 1rem;
+  color: rgb(7, 35, 87);
+}
+
+.description textarea {
+  font-family: "Space Mono", monospace;
+  font-size: 1rem;
+}
+
+.water-intake {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 20px 0;
+}
+
+.waterIntakeValue {
+  font-family: "Space Mono", monospace;
+  font-size: 1.2rem;
+}
+
+.water-bottle {
+  width: 60px;
+  height: auto;
+  cursor: pointer;
+  opacity: 0.3;
+  transition: opacity 0.3s ease, filter 0.3s ease; /* Smooth transition */
+}
+
+.water-bottle:hover {
+  opacity: 0.6;
+  transform: scale(1.1);
+}
+
+.water-bottle.drank {
+  opacity: 1;
+}
+
+
+/* Footer */
+footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 1em;
+}
+/* Tag Input Container */
+#tag-container {
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  background-color: #f5f7fa;
+}
+
+#tag-input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-family: "Space Mono", monospace;
+  font-size: 1rem;
+  padding: 5px;
+  color: #333;
+}
+
+#tag-input:focus {
+  outline-color: #2b56ce;
+  color: #2b56ce;
+}
+
+/* Tag List */
+#tag-list {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Individual Tag */
+.tag {
+  background-color: #263238;
+  color: #fff;
+  padding: 8px 12px;
+  font-size: 1rem;
+  font-family: "Space Mono", monospace;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Remove Tag Button */
+.remove-tag {
+  background: none;
+  border: none;
+  color: #d9e9fe;
+  cursor: pointer;
+  font-size: 1rem;
+  font-family: "Space Mono", monospace;
+  transition: color 0.3s ease;
+}
+
+.remove-tag:hover {
+  color: red;
+}
+
+/* Error Popup Style */
+.error-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 380px;
+  padding: 20px 30px;
+  background: #d9e9fe; /* Matches the popup background */
+  color: #222; /* Keeps text readable */
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.15); /* Matches popup shadow */
+  border-radius: 10px;
+  z-index: 1000; /* Ensures it appears above other elements */
+  display: none; /* Hidden by default */
+}
+
+.error-popup.active {
+  display: block; /* Show when active */
+}
+
+/*.error-popup .close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 20px;
+  height: 20px;
+  background: #84898b;
+  color: #fff;
+  text-align: center;
+  line-height: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+}*/
+
+.error-popup .message {
+  text-align: center;
+  font-family: "Space Mono", monospace; /* Matches typography */
+  font-size: 1.2rem;
+  color: #2b56ce; /* Matches color scheme */
+  margin-bottom: 20px;
+}
+
+.error-popup .button-container {
+  text-align: center;
+}
+
+.error-popup .button-container button {
+  width: auto;
+  padding: 10px 20px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background: #3a4ace;
+  color: #f5f5f5;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.error-popup .button-container button:hover {
+  background: #2b56ce; /* Subtle hover effect */
+}
